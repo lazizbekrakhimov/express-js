@@ -1,0 +1,42 @@
+[
+  {
+    "id": 1,
+    "name": "Uzbekistan",
+    "capital": "Tashkent",
+    "population": 38069116,
+    "area_km2": 448978,
+    "continent": "Asia"
+  },
+  {
+    "id": 2,
+    "name": "Kazakhstan",
+    "capital": "Astana",
+    "population": 20843754,
+    "area_km2": 2724900,
+    "continent": "Asia"
+  },
+  {
+    "id": 3,
+    "name": "Kyrgyzstan",
+    "capital": "Bishkek",
+    "population": 7340000,
+    "area_km2": 199951,
+    "continent": "Asia"
+  },
+  {
+    "id": 4,
+    "name": "Tajikistan",
+    "capital": "Dushanbe",
+    "population": 10576000,
+    "area_km2": 141400,
+    "continent": "Asia"
+  },
+  {
+    "id": 5,
+    "name": "Turkmenistan",
+    "capital": "Ashgabat",
+    "population": 7618850,
+    "area_km2": 488100,
+    "continent": "Asia"
+  }
+]
